@@ -1,0 +1,11 @@
+Fotos de las variedades. Sube una foto cuadrada con el nombre EXACTO:
+
+  explorer.jpg
+  mondial.jpg
+  be-sweet.jpg
+  mandarin-xpression.jpg
+  pink-xpression.jpg
+  mandala.jpg
+
+Si subes una con el mismo nombre de una que ya existe, la reemplaza.
+Mientras una variedad no tenga foto, se ve un dibujo de rosa con su color.

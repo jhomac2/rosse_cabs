@@ -1,0 +1,3 @@
+Sube aquí un video llamado  finca.mp4  y aparecerá solo en la sección "La finca",
+en lugar de la foto grande. Usa formato MP4 y que pese menos de 25 MB.
+Los videos para la galería van en la carpeta "galeria", no aquí.
