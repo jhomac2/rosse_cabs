@@ -23,6 +23,11 @@ window.ROSSE = {
   // Punto que se ve en el mapa de la página (latitud y longitud de la finca)
   mapa: { lat: 0.1027046, lng: -78.18573 },
 
+  // Foto de la primera escena (el Cayambe). Es de Unsplash, de uso libre.
+  // Si la dejas vacía (""), se ve el paisaje dibujado y animado.
+  // También puedes poner una foto tuya, por ejemplo: "img/cine/paramo.jpg"
+  fotoInicio: "https://images.unsplash.com/photo-1597043938682-98bd6a1c01e8",
+
   // Crédito del diseño (logo de TikTok en el pie de página)
   disenador: "https://www.tiktok.com/@jhordycabascango21",
 
@@ -41,6 +46,11 @@ window.ROSSE = {
     "05-corte-del-dia.jpg": "Corte del día",
     "06-rosas-rosa-pastel.jpg": "Rosas en rosa pastel",
     "07-cuidado-del-cultivo.jpg": "Cuidado diario del cultivo",
-    "08-explorer-en-la-finca.jpg": "Explorer en la finca"
+    "08-explorer-en-la-finca.jpg": "Explorer en la finca",
+    "09-mandarin-en-la-mano.jpg": "Mandarin Xpression en la mano",
+    "10-cosecha-de-rosas-claras.jpg": "Cosecha de rosas claras",
+    "11-rosas-rosa-y-crema.jpg": "Rosas en rosa y crema",
+    "12-de-camino-con-la-cosecha.jpg": "De camino con la cosecha",
+    "13-brotes-nuevos.jpg": "Brotes nuevos de la próxima cosecha"
   }
 };

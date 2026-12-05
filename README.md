@@ -39,7 +39,7 @@ Página web de ROSSE CAB'S, productores de rosas en Loma Gorda, Tupigachi (Pedro
 
 ## 3. Fotos de las variedades
 
-Sube las fotos a la carpeta **`img/variedades`** con estos nombres exactos (mejor si son cuadradas):
+Sube las fotos a la carpeta **`img/variedades`** con estos nombres exactos (mejor si son verticales):
 
 | Variedad | Nombre del archivo |
 |---|---|
@@ -54,9 +54,23 @@ Si una variedad no tiene foto, se ve un dibujo de rosa con su color. Si subes un
 
 ---
 
-## 4. Video de la finca
+## 4. Las escenas de la portada (la parte que cambia al bajar)
 
-Sube un video llamado **`finca.mp4`** a la carpeta **`videos`**. Aparece solo en la sección "La finca", en lugar de la foto grande.
+Cada escena usa un archivo. Para cambiarla, sube otro **con el mismo nombre** y reemplaza al anterior:
+
+| Escena | Archivo |
+|---|---|
+| Tupigachi (el Cayambe) | se cambia en `config.js`, en `fotoInicio` |
+| Altura | `videos/altura.mp4` |
+| Invernadero | `videos/invernadero.mp4` |
+| Rosa | `videos/rosa.mp4` |
+| Cosecha | `img/cine/cosecha.jpg` |
+| 25 tallos | `img/cine/bonche.jpg` |
+| Tierra de Dios | `videos/campo.mp4` |
+
+- Los videos deben ser **verticales**, en **MP4**, cortos (5 a 10 segundos) y de menos de 25 MB.
+- Si cambias un video, la imagen que se ve mientras carga sigue siendo la vieja (está en `img/cine/` con el mismo nombre en `.jpg`). Puedes reemplazarla también, o pídeselo a Claude.
+- La foto del Cayambe es de Unsplash (uso libre). Si en `config.js` dejas `fotoInicio: ""`, se ve el paisaje dibujado y animado.
 
 ---
 
@@ -86,8 +100,8 @@ Cuando ya tengas tu link, abre `index.html`, busca `og:image` y cambia `img/og-i
 | `index.html` | La página |
 | `config.js` | Tus datos: WhatsApp, redes, ubicación, títulos de fotos |
 | `galeria/` | Fotos y videos de la galería |
-| `img/` | Logo, fotos de las secciones y de las variedades |
-| `videos/` | El video de la finca (`finca.mp4`) |
+| `img/` | Logo, fotos de la portada (`img/cine`), de las secciones y de las variedades |
+| `videos/` | Los videos de la portada |
 | `assets/` | Estilos, funciones y letras de la página (no hace falta tocarlo) |
 
 ---

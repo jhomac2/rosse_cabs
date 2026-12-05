@@ -63,7 +63,11 @@
   }
 
   var barra = document.getElementById('barra');
-  function alBajar() { barra.classList.toggle('barra--fija', window.scrollY > 40); }
+  var cineSec = document.querySelector('.cine');
+  function alBajar() {
+    var limite = cineSec ? cineSec.offsetTop + cineSec.offsetHeight - 90 : 40;
+    barra.classList.toggle('barra--fija', window.scrollY > limite);
+  }
   window.addEventListener('scroll', alBajar, { passive: true });
   alBajar();
 
@@ -90,6 +94,183 @@
     }, { once: true });
     v.src = img.getAttribute('data-video');
   });
+
+
+  /* ---------- Presentación cinematográfica ---------- */
+  (function () {
+    var cine = document.querySelector('.cine');
+    if (!cine) return;
+
+    // Foto del Cayambe (config.js). Si no carga, se queda el paisaje dibujado.
+    var paisaje = cine.querySelector('.paisaje');
+    var foto = cine.querySelector('[data-foto-inicio]');
+    var urlFoto = String(C.fotoInicio || '').trim();
+    var credito = document.querySelector('[data-credito-foto]');
+    if (credito && !/unsplash\.com/.test(urlFoto)) credito.hidden = true;
+    if (foto && urlFoto) {
+      if (/images\.unsplash\.com/.test(urlFoto)) {
+        var base = urlFoto.split('?')[0] + '?auto=format&fit=crop&q=80&w=';
+        foto.srcset = base + '1000 1000w, ' + base + '1600 1600w, ' + base + '2400 2400w';
+        foto.sizes = '100vw';
+        foto.src = base + '1600';
+      } else {
+        foto.src = urlFoto;
+      }
+      foto.addEventListener('load', function () { paisaje.classList.add('con-foto'); });
+      foto.addEventListener('error', function () { foto.remove(); });
+    } else if (foto) {
+      foto.remove();
+    }
+
+    // Letras de las palabras grandes
+    cine.querySelectorAll('.palabra .letras').forEach(function (el) {
+      var texto = el.textContent;
+      el.textContent = '';
+      var sr = document.createElement('span');
+      sr.className = 'sr';
+      sr.textContent = texto;
+      var vis = document.createElement('span');
+      vis.setAttribute('aria-hidden', 'true');
+      Array.prototype.forEach.call(texto, function (ch, i) {
+        var l = document.createElement('span');
+        l.className = 'l';
+        l.style.setProperty('--i', i);
+        l.textContent = ch === ' ' ? ' ' : ch;
+        vis.appendChild(l);
+      });
+      el.appendChild(sr);
+      el.appendChild(vis);
+    });
+
+    var textos = Array.prototype.slice.call(cine.querySelectorAll('.texto'));
+    var N = textos.length;
+    function porIndice(sel) {
+      var m = [];
+      cine.querySelectorAll(sel).forEach(function (el) { m[+el.getAttribute('data-i')] = el; });
+      return m;
+    }
+    var fondos = porIndice('.fondo');
+    var medias = porIndice('.ventana__media');
+    var ventana = cine.querySelector('.cine__ventana');
+    var guia = cine.querySelectorAll('.cine__guia li');
+    var barraProg = cine.querySelector('.cine__progreso span');
+    var pista = cine.querySelector('.cine__pista');
+    var capas = cine.querySelectorAll('.paisaje__capa');
+    var estrellas = cine.querySelector('.paisaje__estrellas');
+    var albaScroll = cine.querySelector('.paisaje__alba--scroll');
+
+    // En celular, el dibujo se centra en el Cayambe
+    var svgPaisaje = cine.querySelector('.paisaje__svg');
+    function encuadre() {
+      if (!svgPaisaje) return;
+      var vertical = window.innerWidth / window.innerHeight < 0.9;
+      svgPaisaje.setAttribute('viewBox', vertical ? '620 0 800 900' : '0 0 1600 900');
+    }
+    encuadre();
+    window.addEventListener('resize', encuadre);
+
+    cine.style.setProperty('--escenas', N);
+    cine.classList.add('cine--vivo');
+
+    function limitar(v, a, b) { return Math.max(a, Math.min(b, v)); }
+    function peso(f) {
+      var a = Math.abs(f);
+      if (a <= 0.3) return 1;
+      if (a >= 0.7) return 0;
+      return 1 - (a - 0.3) / 0.4;
+    }
+    function cargarVideo(m) {
+      var v = m && m.querySelector('video[data-src]');
+      if (v) { v.src = v.getAttribute('data-src'); v.removeAttribute('data-src'); v.load(); }
+    }
+
+    var actual = -1;
+    var pendiente = false;
+
+    function pintar() {
+      pendiente = false;
+      var r = cine.getBoundingClientRect();
+      var recorrido = r.height - window.innerHeight;
+      var prog = recorrido > 0 ? limitar(-r.top / recorrido, 0, 1) : 0;
+      var p = prog * (N - 1);
+
+      for (var i = 0; i < N; i++) {
+        var f = p - i;
+        var w = peso(f);
+        var avance = limitar((f + 0.7) / 1.4, 0, 1);
+        if (fondos[i]) {
+          fondos[i].style.opacity = w;
+        }
+        if (medias[i]) {
+          medias[i].style.opacity = w;
+          var el = medias[i].firstElementChild;
+          if (el && !reduceMov) el.style.transform = 'scale(' + (1.1 - 0.08 * avance).toFixed(4) + ')';
+          if (Math.abs(f) < 1.6) cargarVideo(medias[i]);
+        }
+        textos[i].style.opacity = w;
+        textos[i].classList.toggle('activa', w > 0.5);
+      }
+      if (ventana) ventana.style.opacity = 1 - peso(p);
+
+      // Paisaje: el sol sube, las capas se mueven y la cámara avanza
+      var t0 = limitar(p, 0, 1);
+      if (!reduceMov) {
+        capas.forEach(function (g) {
+          var k = parseFloat(g.getAttribute('data-k')) || 0;
+          g.style.transform = 'translateY(' + (t0 * k * 140).toFixed(1) + 'px)';
+        });
+        if (paisaje) paisaje.style.transform = 'scale(' + (1 + 0.12 * t0).toFixed(4) + ')';
+      }
+      if (estrellas) estrellas.style.opacity = Math.max(0, 1 - t0 * 1.6);
+      if (albaScroll) albaScroll.style.opacity = (t0 * 0.6).toFixed(3);
+
+      if (barraProg) barraProg.style.transform = 'scaleX(' + prog.toFixed(4) + ')';
+      if (pista) pista.classList.toggle('oculta', prog > 0.02);
+
+      var ahora = Math.round(p);
+      if (ahora !== actual) {
+        actual = ahora;
+        guia.forEach(function (li, k) { li.classList.toggle('activo', k === ahora); });
+        medias.forEach(function (m, k) {
+          var v = m && m.querySelector('video');
+          if (!v) return;
+          if (k === ahora && !reduceMov) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+          else v.pause();
+        });
+      }
+    }
+
+    function pedir() { if (!pendiente) { pendiente = true; requestAnimationFrame(pintar); } }
+    window.addEventListener('scroll', pedir, { passive: true });
+    window.addEventListener('resize', pedir);
+    pintar();
+  })();
+
+  /* ---------- Carrusel de variedades ---------- */
+  (function () {
+    var car = document.getElementById('carrusel');
+    if (!car) return;
+    var botones = document.querySelectorAll('.carrusel__boton');
+    function paso() {
+      var t = car.querySelector('.tarjeta');
+      return t ? t.getBoundingClientRect().width + 24 : 300;
+    }
+    function estado() {
+      var max = car.scrollWidth - car.clientWidth - 4;
+      botones.forEach(function (b) {
+        var dir = +b.getAttribute('data-dir');
+        b.disabled = dir < 0 ? car.scrollLeft <= 4 : car.scrollLeft >= max;
+      });
+    }
+    botones.forEach(function (b) {
+      b.addEventListener('click', function () {
+        car.scrollBy({ left: paso() * +b.getAttribute('data-dir'), behavior: reduceMov ? 'auto' : 'smooth' });
+      });
+    });
+    car.addEventListener('scroll', estado, { passive: true });
+    window.addEventListener('resize', estado);
+    estado();
+  })();
 
   /* ---------- Galería automática ---------- */
   var EXT_IMG = /\.(jpe?g|png|webp|gif|avif)$/i;

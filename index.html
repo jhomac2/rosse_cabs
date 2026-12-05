@@ -59,9 +59,9 @@
       <span class="nav__icono" aria-hidden="true"></span>
     </button>
     <ul class="nav__menu" id="menu">
-      <li><a href="#vendemos">Qué vendemos</a></li>
       <li><a href="#variedades">Variedades</a></li>
-      <li><a href="#finca">La finca</a></li>
+      <li><a href="#vendemos">Qué vendemos</a></li>
+      <li><a href="#precio">Precio</a></li>
       <li><a href="#galeria">Fotos</a></li>
       <li><a href="#envios">Envíos y pagos</a></li>
       <li><a href="#pedido">Contacto</a></li>
@@ -72,34 +72,193 @@
   </nav>
 </div>
 
-<!-- ============ PORTADA ============ -->
-<header class="hero" id="inicio">
-  <div class="hero__grid contenedor">
-    <div class="hero__texto">
-      <h1>Rosas que cuentan tu historia</h1>
-      <p class="firma">Tierra de Dios</p>
-      <p class="hero__intro">Somos productores de rosas en Loma Gorda, Tupigachi (Pedro Moncayo). Sembramos, cortamos y empacamos en nuestra propia finca: flor nacional, flor premium y arreglos, sin intermediarios.</p>
-      <div class="botones">
-        <a class="boton" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero hacer un pedido de rosas.">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
-          Pedir por WhatsApp
-        </a>
-        <a class="boton boton--linea" href="#precio">Ver precio y variedades</a>
+<!-- ============ PRESENTACIÓN CINEMATOGRÁFICA ============
+     Escenas que cambian al bajar. Para cambiar un video o foto, reemplaza el archivo
+     con el MISMO nombre (videos/altura.mp4, videos/invernadero.mp4, videos/rosa.mp4,
+     img/cine/cosecha.jpg, img/cine/bonche.jpg, videos/campo.mp4).
+     La foto del Cayambe de la primera escena se cambia en config.js. -->
+<section class="cine" id="inicio" aria-label="Así es nuestra finca">
+  <div class="cine__escenario">
+
+    <div class="cine__fondos" aria-hidden="true">
+      <div class="fondo fondo--paisaje" data-i="0">
+        <div class="paisaje">
+          <svg class="paisaje__svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-noche" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1626"/><stop offset=".55" stop-color="#1f2b45"/><stop offset=".8" stop-color="#3d3a55"/></linearGradient>
+    <linearGradient id="g-alba" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a48"/><stop offset=".35" stop-color="#5b4f7a"/><stop offset=".55" stop-color="#c9808a"/><stop offset=".68" stop-color="#f2a37e"/><stop offset=".8" stop-color="#f8cf9c"/></linearGradient>
+    <radialGradient id="g-sol"><stop offset="0" stop-color="#fff1d6"/><stop offset=".25" stop-color="#ffd29a" stop-opacity=".9"/><stop offset="1" stop-color="#ff9e74" stop-opacity="0"/></radialGradient>
+    <linearGradient id="g-lejos" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f86b0"/><stop offset="1" stop-color="#6e6c95"/></linearGradient>
+    <linearGradient id="g-cay" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d5c86"/><stop offset=".6" stop-color="#3e4566"/><stop offset="1" stop-color="#2f3a52"/></linearGradient>
+    <linearGradient id="g-nieve" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3d2"/><stop offset=".45" stop-color="#f4d4d6"/><stop offset="1" stop-color="#a9a8c8"/></linearGradient>
+    <linearGradient id="g-medio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f5552"/><stop offset="1" stop-color="#263632"/></linearGradient>
+    <linearGradient id="g-cerca" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22382b"/><stop offset="1" stop-color="#142019"/></linearGradient>
+    <linearGradient id="g-inv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ddd6"/><stop offset=".35" stop-color="#c9cfd8"/><stop offset="1" stop-color="#6f7b8a"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g-noche)"/>
+  <rect class="paisaje__alba paisaje__alba--carga" width="1600" height="900" fill="url(#g-alba)"/>
+  <rect class="paisaje__alba paisaje__alba--scroll" width="1600" height="900" fill="url(#g-alba)"/>
+  <g class="paisaje__estrellas" fill="#fff"><circle cx="867" cy="166" r="1.4" opacity="0.73"/><circle cx="1261" cy="250" r="0.8" opacity="0.47"/><circle cx="641" cy="265" r="0.8" opacity="0.64"/><circle cx="1170" cy="327" r="1.5" opacity="0.63"/><circle cx="310" cy="200" r="1.0" opacity="0.87"/><circle cx="1157" cy="115" r="1.8" opacity="0.36"/><circle cx="163" cy="155" r="1.0" opacity="0.64"/><circle cx="1576" cy="201" r="0.6" opacity="0.94"/><circle cx="550" cy="212" r="1.6" opacity="0.38"/><circle cx="622" cy="235" r="0.8" opacity="0.92"/><circle cx="694" cy="210" r="0.7" opacity="0.96"/><circle cx="1155" cy="153" r="1.5" opacity="0.36"/><circle cx="254" cy="328" r="0.6" opacity="0.71"/><circle cx="745" cy="216" r="1.3" opacity="0.72"/><circle cx="759" cy="309" r="0.8" opacity="0.68"/><circle cx="34" cy="264" r="1.5" opacity="0.37"/><circle cx="1199" cy="46" r="1.8" opacity="0.44"/><circle cx="1398" cy="9" r="0.9" opacity="0.65"/><circle cx="1222" cy="108" r="1.3" opacity="0.88"/><circle cx="97" cy="244" r="1.7" opacity="0.76"/><circle cx="1304" cy="171" r="1.6" opacity="0.91"/><circle cx="209" cy="50" r="1.2" opacity="0.91"/><circle cx="1242" cy="201" r="1.5" opacity="0.40"/><circle cx="226" cy="204" r="0.7" opacity="0.34"/><circle cx="1092" cy="175" r="1.2" opacity="0.84"/><circle cx="1413" cy="19" r="0.8" opacity="0.33"/><circle cx="156" cy="149" r="0.6" opacity="0.93"/><circle cx="101" cy="107" r="1.8" opacity="0.72"/><circle cx="319" cy="91" r="1.2" opacity="0.87"/><circle cx="812" cy="82" r="1.2" opacity="0.91"/><circle cx="1484" cy="305" r="1.7" opacity="0.44"/><circle cx="716" cy="137" r="1.1" opacity="0.52"/><circle cx="1074" cy="141" r="0.9" opacity="0.51"/><circle cx="196" cy="256" r="1.7" opacity="0.75"/><circle cx="586" cy="84" r="0.8" opacity="0.63"/><circle cx="1195" cy="31" r="1.7" opacity="0.41"/><circle cx="1069" cy="74" r="1.4" opacity="1.00"/><circle cx="646" cy="139" r="1.0" opacity="0.36"/><circle cx="586" cy="112" r="1.2" opacity="0.79"/><circle cx="615" cy="171" r="1.0" opacity="0.97"/><circle cx="181" cy="303" r="0.9" opacity="0.91"/><circle cx="134" cy="90" r="1.7" opacity="0.43"/><circle cx="1209" cy="271" r="1.6" opacity="0.77"/><circle cx="1514" cy="134" r="1.2" opacity="0.66"/><circle cx="791" cy="108" r="0.9" opacity="0.86"/><circle cx="293" cy="295" r="0.9" opacity="0.31"/><circle cx="142" cy="86" r="1.3" opacity="0.46"/><circle cx="423" cy="40" r="0.6" opacity="1.00"/><circle cx="668" cy="302" r="1.3" opacity="0.33"/><circle cx="1135" cy="310" r="1.8" opacity="0.48"/><circle cx="290" cy="308" r="1.4" opacity="0.67"/><circle cx="329" cy="147" r="1.4" opacity="0.49"/><circle cx="1286" cy="328" r="0.6" opacity="0.31"/><circle cx="809" cy="323" r="1.2" opacity="0.47"/><circle cx="715" cy="217" r="1.4" opacity="0.76"/><circle cx="873" cy="293" r="1.8" opacity="0.52"/><circle cx="344" cy="76" r="0.8" opacity="0.92"/><circle cx="1166" cy="46" r="1.8" opacity="0.99"/><circle cx="1339" cy="5" r="1.4" opacity="0.92"/><circle cx="689" cy="18" r="1.4" opacity="0.57"/><circle cx="810" cy="320" r="1.3" opacity="0.78"/><circle cx="72" cy="61" r="0.9" opacity="0.30"/><circle cx="583" cy="109" r="1.8" opacity="0.53"/><circle cx="55" cy="291" r="0.9" opacity="0.43"/><circle cx="537" cy="28" r="0.9" opacity="0.76"/><circle cx="397" cy="256" r="0.7" opacity="0.87"/><circle cx="230" cy="194" r="1.1" opacity="0.51"/><circle cx="1007" cy="28" r="1.7" opacity="0.90"/><circle cx="248" cy="295" r="1.5" opacity="0.72"/><circle cx="1223" cy="238" r="1.2" opacity="0.50"/><circle cx="990" cy="48" r="1.6" opacity="0.80"/><circle cx="821" cy="142" r="1.4" opacity="0.65"/><circle cx="1456" cy="248" r="1.3" opacity="0.87"/><circle cx="26" cy="227" r="1.6" opacity="0.80"/><circle cx="1530" cy="212" r="0.7" opacity="0.33"/><circle cx="1019" cy="317" r="1.1" opacity="0.62"/><circle cx="81" cy="6" r="1.2" opacity="0.47"/><circle cx="422" cy="151" r="0.7" opacity="0.95"/><circle cx="1437" cy="30" r="1.2" opacity="0.82"/><circle cx="758" cy="267" r="1.6" opacity="0.46"/><circle cx="1210" cy="76" r="1.4" opacity="0.62"/><circle cx="1353" cy="25" r="1.7" opacity="0.50"/><circle cx="75" cy="209" r="0.8" opacity="0.72"/><circle cx="531" cy="215" r="1.4" opacity="0.73"/><circle cx="214" cy="159" r="1.2" opacity="0.98"/><circle cx="159" cy="72" r="1.2" opacity="0.80"/><circle cx="457" cy="154" r="1.5" opacity="1.00"/><circle cx="879" cy="103" r="0.7" opacity="0.63"/><circle cx="463" cy="25" r="1.2" opacity="1.00"/><circle cx="1590" cy="128" r="1.7" opacity="0.95"/></g>
+  <g class="paisaje__capa" data-k="-1.1"><g class="paisaje__sol"><circle cx="1215" cy="430" r="300" fill="url(#g-sol)" opacity=".75"/><circle cx="1215" cy="430" r="34" fill="#fff4de"/></g></g>
+  <g class="paisaje__capa" data-k="0.08"><path d="M-20 900 L-20 464.7 L-10 463.1 L0 463.8 L10 462.7 L20 459.3 L30 455.2 L40 449.8 L50 443.6 L60 440.4 L70 443.0 L80 447.1 L90 445.9 L100 438.8 L110 432.9 L120 432.9 L130 435.8 L140 436.3 L150 435.0 L160 436.0 L170 439.4 L180 441.5 L190 440.8 L200 440.2 L210 441.6 L220 443.7 L230 446.0 L240 450.9 L250 458.8 L260 464.6 L270 463.7 L280 459.6 L290 460.8 L300 469.7 L310 479.7 L320 484.4 L330 484.9 L340 485.9 L350 488.8 L360 492.1 L370 496.1 L380 501.6 L390 506.4 L400 507.2 L410 505.6 L420 507.4 L430 514.2 L440 520.1 L450 519.6 L460 515.7 L470 514.9 L480 518.6 L490 521.7 L500 521.4 L510 520.3 L520 521.0 L530 521.5 L540 520.0 L550 518.0 L560 517.5 L570 516.9 L580 514.0 L590 511.3 L600 513.2 L610 517.8 L620 517.9 L630 510.6 L640 502.3 L650 500.7 L660 505.4 L670 510.1 L680 510.9 L690 509.0 L700 506.2 L710 502.6 L720 500.1 L730 502.0 L740 508.1 L750 512.4 L760 511.1 L770 507.9 L780 509.1 L790 514.3 L800 517.5 L810 516.5 L820 516.2 L830 520.3 L840 526.5 L850 530.1 L860 531.2 L870 532.8 L880 535.2 L890 536.9 L900 538.8 L910 543.5 L920 549.5 L930 551.8 L940 549.5 L950 548.6 L960 553.8 L970 561.1 L980 563.1 L990 559.0 L1000 555.1 L1010 556.2 L1020 560.2 L1030 563.1 L1040 564.2 L1050 563.6 L1060 559.8 L1070 553.2 L1080 548.5 L1090 550.0 L1100 554.5 L1110 554.3 L1120 547.7 L1130 540.5 L1140 537.5 L1150 536.1 L1160 531.8 L1170 525.7 L1180 522.1 L1190 521.4 L1200 519.7 L1210 515.0 L1220 509.3 L1230 504.2 L1240 498.5 L1250 492.5 L1260 489.9 L1270 492.2 L1280 493.6 L1290 488.3 L1300 478.3 L1310 472.0 L1320 473.0 L1330 476.2 L1340 475.6 L1350 471.8 L1360 468.7 L1370 467.4 L1380 466.6 L1390 466.9 L1400 469.2 L1410 471.3 L1420 469.2 L1430 464.7 L1440 464.0 L1450 469.7 L1460 476.1 L1470 476.9 L1480 473.6 L1490 472.6 L1500 475.6 L1510 478.4 L1520 478.8 L1530 479.3 L1540 482.2 L1550 485.3 L1560 486.4 L1570 486.4 L1580 487.4 L1590 487.4 L1600 484.6 L1610 482.1 L1620 485.2 L1620 900Z" fill="url(#g-lejos)" opacity=".85"/></g>
+  <g class="paisaje__capa" data-k="0.14"><path d="M330 900 L330 510.1 L338 502.8 L346 496.8 L354 491.8 L362 487.3 L370 484.0 L378 482.2 L386 481.3 L394 479.2 L402 475.2 L410 470.7 L418 468.3 L426 468.9 L434 470.5 L442 469.4 L450 464.1 L458 456.2 L466 449.1 L474 444.7 L482 441.7 L490 438.0 L498 432.5 L506 426.7 L514 422.4 L522 419.6 L530 417.3 L538 414.5 L546 411.7 L554 409.8 L562 408.9 L570 407.6 L578 404.5 L586 400.5 L594 397.6 L602 396.8 L610 396.4 L618 392.8 L626 384.3 L634 373.1 L642 363.6 L650 358.7 L658 358.1 L666 358.8 L674 358.4 L682 356.5 L690 354.0 L698 351.5 L706 348.8 L714 345.8 L722 343.9 L730 344.3 L738 346.2 L746 347.0 L754 343.9 L762 336.9 L770 328.7 L778 322.5 L786 318.6 L794 314.8 L802 308.8 L810 300.8 L818 293.6 L826 289.4 L834 287.8 L842 286.4 L850 283.0 L858 278.5 L866 273.9 L874 269.8 L882 265.3 L890 259.6 L898 253.2 L906 247.7 L914 243.6 L922 239.6 L930 234.0 L938 227.3 L946 222.4 L954 222.4 L962 227.5 L970 234.3 L978 238.9 L986 240.0 L994 239.7 L1002 240.9 L1010 244.8 L1018 250.0 L1026 254.5 L1034 257.4 L1042 258.9 L1050 258.8 L1058 256.2 L1066 251.1 L1074 245.3 L1082 241.8 L1090 242.1 L1098 245.0 L1106 247.2 L1114 247.0 L1122 245.7 L1130 246.2 L1138 250.2 L1146 256.2 L1154 261.5 L1162 264.8 L1170 267.3 L1178 271.3 L1186 277.2 L1194 283.7 L1202 288.8 L1210 291.9 L1218 294.6 L1226 298.0 L1234 301.5 L1242 304.6 L1250 308.0 L1258 313.3 L1266 321.6 L1274 330.8 L1282 337.6 L1290 339.7 L1298 338.6 L1306 338.2 L1314 341.3 L1322 347.3 L1330 353.3 L1338 356.7 L1346 357.6 L1354 358.0 L1362 359.5 L1370 362.0 L1378 364.9 L1386 368.4 L1394 373.2 L1402 378.9 L1410 384.0 L1418 386.6 L1426 386.8 L1434 387.3 L1442 390.8 L1450 397.3 L1458 403.7 L1466 407.0 L1474 406.7 L1482 405.5 L1490 406.4 L1498 409.9 L1506 414.3 L1514 417.9 L1522 421.1 L1530 425.2 L1538 431.3 L1546 438.3 L1554 444.4 L1562 449.3 L1570 453.6 L1578 458.1 L1586 461.9 L1594 463.5 L1602 463.1 L1610 463.0 L1618 465.8 L1626 471.5 L1634 477.1 L1642 479.2 L1650 477.0 L1658 473.6 L1666 473.1 L1674 477.4 L1682 485.2 L1690 493.7 L1698 501.4 L1698 900Z" fill="url(#g-cay)"/><path d="M642 363.6 L650 358.7 L658 358.1 L666 358.8 L674 358.4 L682 356.5 L690 354.0 L698 351.5 L706 348.8 L714 345.8 L722 343.9 L730 344.3 L738 346.2 L746 347.0 L754 343.9 L762 336.9 L770 328.7 L778 322.5 L786 318.6 L794 314.8 L802 308.8 L810 300.8 L818 293.6 L826 289.4 L834 287.8 L842 286.4 L850 283.0 L858 278.5 L866 273.9 L874 269.8 L882 265.3 L890 259.6 L898 253.2 L906 247.7 L914 243.6 L922 239.6 L930 234.0 L938 227.3 L946 222.4 L954 222.4 L962 227.5 L970 234.3 L978 238.9 L986 240.0 L994 239.7 L1002 240.9 L1010 244.8 L1018 250.0 L1026 254.5 L1034 257.4 L1042 258.9 L1050 258.8 L1058 256.2 L1066 251.1 L1074 245.3 L1082 241.8 L1090 242.1 L1098 245.0 L1106 247.2 L1114 247.0 L1122 245.7 L1130 246.2 L1138 250.2 L1146 256.2 L1154 261.5 L1162 264.8 L1170 267.3 L1178 271.3 L1186 277.2 L1194 283.7 L1202 288.8 L1210 291.9 L1218 294.6 L1226 298.0 L1234 301.5 L1242 304.6 L1250 308.0 L1258 313.3 L1266 321.6 L1274 330.8 L1282 337.6 L1290 339.7 L1298 338.6 L1306 338.2 L1314 341.3 L1322 347.3 L1330 353.3 L1338 356.7 L1346 357.6 L1354 358.0 L1362 359.5 L1370 362.0 L1378 364.9 L1386 368.4 L1386 370.4 L1378 369.3 L1370 368.3 L1362 370.2 L1354 373.0 L1346 373.9 L1338 373.9 L1330 376.3 L1322 385.7 L1314 397.0 L1306 396.1 L1298 382.7 L1290 373.3 L1282 372.8 L1274 365.3 L1266 347.6 L1258 332.0 L1250 329.2 L1242 334.3 L1234 333.5 L1226 323.3 L1218 322.1 L1210 345.3 L1202 366.1 L1194 351.7 L1186 315.0 L1178 293.5 L1170 295.2 L1162 303.0 L1154 300.6 L1146 285.8 L1138 273.9 L1130 276.7 L1122 286.9 L1114 292.6 L1106 306.7 L1098 327.4 L1090 335.2 L1082 326.1 L1074 316.4 L1066 313.8 L1058 316.3 L1050 327.3 L1042 335.6 L1034 327.5 L1026 306.8 L1018 290.6 L1010 289.1 L1002 306.7 L994 327.9 L986 324.0 L978 296.4 L970 275.9 L962 272.2 L954 263.4 L946 251.6 L938 252.9 L930 268.9 L922 283.0 L914 282.5 L906 275.3 L898 286.4 L890 325.9 L882 355.2 L874 342.4 L866 310.9 L858 302.3 L850 316.7 L842 329.7 L834 330.5 L826 327.4 L818 334.7 L810 352.8 L802 367.1 L794 370.0 L786 377.9 L778 393.5 L770 399.3 L762 388.6 L754 374.1 L746 365.3 L738 362.2 L730 364.8 L722 366.2 L714 363.5 L706 360.8 L698 363.1 L690 368.7 L682 375.6 L674 380.0 L666 376.7 L658 369.2 L650 365.0 L642 365.6Z" fill="url(#g-nieve)"/><path d="M702 360 q-4 18 2 36 M748 357 q-2 16 1 32 M794 325 q-5 10 -6 19 M840 297 q-1 16 -4 33 M886 273 q-1 15 -4 31 M932 242 q2 18 -5 35 M978 249 q0 15 8 31 M1024 263 q-3 17 10 34 M1070 258 q-1 10 5 21 M1116 257 q-0 11 -9 21 M1162 275 q3 16 1 33 M1208 301 q-2 19 4 37 M1254 320 q1 16 -1 31 M1300 348 q5 18 -1 36" fill="none" stroke="#9c9cbf" stroke-width="2.2" stroke-linecap="round" opacity=".55"/></g>
+  <g class="paisaje__capa" data-k="0.22"><path d="M-20 900 L-20 468.2 L-10 467.1 L0 469.6 L10 468.9 L20 464.5 L30 458.6 L40 450.5 L50 440.9 L60 436.1 L70 440.6 L80 447.6 L90 445.7 L100 434.3 L110 424.7 L120 424.9 L130 429.7 L140 430.5 L150 428.3 L160 429.8 L170 435.0 L180 437.8 L190 435.9 L200 433.8 L210 434.7 L220 436.3 L230 437.7 L240 443.0 L250 452.9 L260 459.1 L270 453.9 L280 443.4 L290 441.4 L300 451.6 L310 463.7 L320 467.1 L330 463.7 L340 461.4 L350 462.3 L360 464.2 L370 467.4 L380 473.5 L390 478.8 L400 478.1 L410 474.0 L420 475.9 L430 486.5 L440 496.2 L450 496.2 L460 491.0 L470 491.6 L480 499.9 L490 508.0 L500 511.0 L510 513.4 L520 518.9 L530 524.9 L540 527.9 L550 530.5 L560 536.0 L570 541.7 L580 543.9 L590 546.7 L600 557.1 L610 572.2 L620 580.1 L630 576.0 L640 570.3 L650 575.5 L660 591.0 L670 606.3 L680 615.1 L690 619.5 L700 622.3 L710 623.6 L720 626.4 L730 636.3 L740 652.6 L750 665.9 L760 669.8 L770 670.5 L780 678.1 L790 690.0 L800 690.0 L810 690.0 L820 690.0 L830 690.0 L840 690.0 L850 690.0 L860 690.0 L870 690.0 L880 690.0 L890 690.0 L900 690.0 L910 690.0 L920 690.0 L930 690.0 L940 690.0 L950 690.0 L960 690.0 L970 690.0 L980 690.0 L990 690.0 L1000 690.0 L1010 690.0 L1020 690.0 L1030 690.0 L1040 690.0 L1050 690.0 L1060 690.0 L1070 690.0 L1080 690.0 L1090 690.0 L1100 690.0 L1100 900Z" fill="url(#g-medio)"/></g>
+  <g class="paisaje__capa" data-k="0.32"><path d="M-20 900 L-20 647.4 L-10 645.3 L0 644.9 L10 643.1 L20 639.7 L30 635.7 L40 630.8 L50 625.3 L60 622.1 L70 623.3 L80 625.8 L90 624.3 L100 618.5 L110 613.6 L120 613.3 L130 615.2 L140 615.4 L150 614.4 L160 615.1 L170 617.6 L180 619.2 L190 618.7 L200 618.3 L210 619.4 L220 621.0 L230 622.6 L240 626.1 L250 631.9 L260 635.9 L270 634.7 L280 631.1 L290 631.3 L300 637.1 L310 643.6 L320 645.9 L330 645.0 L340 644.3 L350 644.9 L360 645.7 L370 646.8 L380 649.0 L390 650.6 L400 649.1 L410 645.8 L420 645.1 L430 648.1 L440 650.5 L450 648.3 L460 643.5 L470 641.3 L480 642.6 L490 643.6 L500 642.4 L510 640.8 L520 640.8 L530 641.0 L540 640.0 L550 638.9 L560 639.2 L570 639.8 L580 639.0 L590 638.7 L600 642.0 L610 647.7 L620 650.2 L630 647.5 L640 644.1 L650 645.9 L660 652.7 L670 659.4 L680 663.2 L690 665.0 L700 666.1 L710 666.5 L720 667.6 L730 671.8 L740 678.9 L750 684.4 L760 685.3 L770 684.6 L780 686.8 L790 691.5 L800 694.4 L810 693.8 L820 693.1 L830 695.5 L840 698.9 L850 700.1 L860 699.0 L870 697.8 L880 697.0 L890 695.3 L900 693.5 L910 693.6 L920 694.5 L930 692.5 L940 687.0 L950 682.6 L960 682.7 L970 684.5 L980 682.4 L990 676.0 L1000 670.0 L1010 667.9 L1020 668.4 L1030 668.4 L1040 667.5 L1050 665.6 L1060 661.9 L1070 656.4 L1080 652.9 L1090 654.4 L1100 658.6 L1110 659.8 L1120 656.6 L1130 653.3 L1140 653.5 L1150 655.2 L1160 655.1 L1170 653.8 L1180 654.6 L1190 657.8 L1200 660.2 L1210 660.4 L1220 659.9 L1230 659.7 L1240 658.9 L1250 657.7 L1260 658.9 L1270 663.4 L1280 667.0 L1290 665.1 L1300 659.4 L1310 656.0 L1320 657.7 L1330 660.5 L1340 660.1 L1350 656.7 L1360 653.5 L1370 651.3 L1380 649.0 L1390 647.1 L1400 646.5 L1410 645.2 L1420 640.7 L1430 634.1 L1440 630.2 L1450 631.0 L1460 632.2 L1470 629.2 L1480 623.3 L1490 619.1 L1500 618.1 L1510 617.2 L1520 614.7 L1530 612.6 L1540 612.5 L1550 613.1 L1560 612.5 L1570 611.6 L1580 611.9 L1590 611.9 L1600 610.2 L1610 609.2 L1620 612.9 L1620 900Z" fill="url(#g-cerca)"/><path d="M520 708.0 Q528.0 703.0 536.0 708.0 Q544.0 703.0 552.0 708.0 Q560.0 703.0 568.0 708.0 Q576.0 703.0 584.0 708.0 Q592.0 703.0 600.0 708.0 Q608.0 703.0 616.0 708.0 Q624.0 703.0 632.0 708.0 Q640.0 703.0 648.0 708.0 Q656.0 703.0 664.0 708.0 Q672.0 703.0 680.0 708.0 Q688.0 703.0 696.0 708.0 Q704.0 703.0 712.0 708.0 Q720.0 703.0 728.0 708.0 Q736.0 703.0 744.0 708.0 Q752.0 703.0 760.0 708.0 Q768.0 703.0 776.0 708.0 Q784.0 703.0 792.0 708.0 Q800.0 703.0 808.0 708.0 Q816.0 703.0 824.0 708.0 Q832.0 703.0 840.0 708.0 Q848.0 703.0 856.0 708.0 Q864.0 703.0 872.0 708.0 Q880.0 703.0 888.0 708.0 Q896.0 703.0 904.0 708.0 Q912.0 703.0 920.0 708.0 Q928.0 703.0 936.0 708.0 Q944.0 703.0 952.0 708.0 Q960.0 703.0 968.0 708.0 Q976.0 703.0 984.0 708.0 Q992.0 703.0 1000.0 708.0 Q1008.0 703.0 1016.0 708.0 Q1024.0 703.0 1032.0 708.0 Q1040.0 703.0 1048.0 708.0 Q1056.0 703.0 1064.0 708.0 Q1072.0 703.0 1080.0 708.0 Q1088.0 703.0 1096.0 708.0 Q1104.0 703.0 1112.0 708.0 Q1120.0 703.0 1128.0 708.0 Q1136.0 703.0 1144.0 708.0 Q1152.0 703.0 1160.0 708.0 Q1168.0 703.0 1176.0 708.0 Q1184.0 703.0 1192.0 708.0 L1180 717 L520 717Z" fill="url(#g-inv)"/><path d="M520 709 L520 717 M536 709 L536 717 M552 709 L552 717 M568 709 L568 717 M584 709 L584 717 M600 709 L600 717 M616 709 L616 717 M632 709 L632 717 M648 709 L648 717 M664 709 L664 717 M680 709 L680 717 M696 709 L696 717 M712 709 L712 717 M728 709 L728 717 M744 709 L744 717 M760 709 L760 717 M776 709 L776 717 M792 709 L792 717 M808 709 L808 717 M824 709 L824 717 M840 709 L840 717 M856 709 L856 717 M872 709 L872 717 M888 709 L888 717 M904 709 L904 717 M920 709 L920 717 M936 709 L936 717 M952 709 L952 717 M968 709 L968 717 M984 709 L984 717 M1000 709 L1000 717 M1016 709 L1016 717 M1032 709 L1032 717 M1048 709 L1048 717 M1064 709 L1064 717 M1080 709 L1080 717 M1096 709 L1096 717 M1112 709 L1112 717 M1128 709 L1128 717 M1144 709 L1144 717 M1160 709 L1160 717 M1176 709 L1176 717" stroke="#7d8896" stroke-width="1" opacity=".45"/><path d="M520 708.0 Q528.0 703.0 536.0 708.0 Q544.0 703.0 552.0 708.0 Q560.0 703.0 568.0 708.0 Q576.0 703.0 584.0 708.0 Q592.0 703.0 600.0 708.0 Q608.0 703.0 616.0 708.0 Q624.0 703.0 632.0 708.0 Q640.0 703.0 648.0 708.0 Q656.0 703.0 664.0 708.0 Q672.0 703.0 680.0 708.0 Q688.0 703.0 696.0 708.0 Q704.0 703.0 712.0 708.0 Q720.0 703.0 728.0 708.0 Q736.0 703.0 744.0 708.0 Q752.0 703.0 760.0 708.0 Q768.0 703.0 776.0 708.0 Q784.0 703.0 792.0 708.0 Q800.0 703.0 808.0 708.0 Q816.0 703.0 824.0 708.0 Q832.0 703.0 840.0 708.0 Q848.0 703.0 856.0 708.0 Q864.0 703.0 872.0 708.0 Q880.0 703.0 888.0 708.0 Q896.0 703.0 904.0 708.0 Q912.0 703.0 920.0 708.0 Q928.0 703.0 936.0 708.0 Q944.0 703.0 952.0 708.0 Q960.0 703.0 968.0 708.0 Q976.0 703.0 984.0 708.0 Q992.0 703.0 1000.0 708.0 Q1008.0 703.0 1016.0 708.0 Q1024.0 703.0 1032.0 708.0 Q1040.0 703.0 1048.0 708.0 Q1056.0 703.0 1064.0 708.0 Q1072.0 703.0 1080.0 708.0 Q1088.0 703.0 1096.0 708.0 Q1104.0 703.0 1112.0 708.0 Q1120.0 703.0 1128.0 708.0 Q1136.0 703.0 1144.0 708.0 Q1152.0 703.0 1160.0 708.0 Q1168.0 703.0 1176.0 708.0 Q1184.0 703.0 1192.0 708.0" fill="none" stroke="#fff6ee" stroke-width="1.2" opacity=".85"/><path d="M180 724.0 Q190.0 718.0 200.0 724.0 Q210.0 718.0 220.0 724.0 Q230.0 718.0 240.0 724.0 Q250.0 718.0 260.0 724.0 Q270.0 718.0 280.0 724.0 Q290.0 718.0 300.0 724.0 Q310.0 718.0 320.0 724.0 Q330.0 718.0 340.0 724.0 Q350.0 718.0 360.0 724.0 Q370.0 718.0 380.0 724.0 Q390.0 718.0 400.0 724.0 Q410.0 718.0 420.0 724.0 Q430.0 718.0 440.0 724.0 Q450.0 718.0 460.0 724.0 Q470.0 718.0 480.0 724.0 Q490.0 718.0 500.0 724.0 Q510.0 718.0 520.0 724.0 Q530.0 718.0 540.0 724.0 Q550.0 718.0 560.0 724.0 Q570.0 718.0 580.0 724.0 Q590.0 718.0 600.0 724.0 Q610.0 718.0 620.0 724.0 Q630.0 718.0 640.0 724.0 Q650.0 718.0 660.0 724.0 Q670.0 718.0 680.0 724.0 Q690.0 718.0 700.0 724.0 Q710.0 718.0 720.0 724.0 Q730.0 718.0 740.0 724.0 Q750.0 718.0 760.0 724.0 L760 735 L180 735Z" fill="url(#g-inv)"/><path d="M180 725 L180 735 M200 725 L200 735 M220 725 L220 735 M240 725 L240 735 M260 725 L260 735 M280 725 L280 735 M300 725 L300 735 M320 725 L320 735 M340 725 L340 735 M360 725 L360 735 M380 725 L380 735 M400 725 L400 735 M420 725 L420 735 M440 725 L440 735 M460 725 L460 735 M480 725 L480 735 M500 725 L500 735 M520 725 L520 735 M540 725 L540 735 M560 725 L560 735 M580 725 L580 735 M600 725 L600 735 M620 725 L620 735 M640 725 L640 735 M660 725 L660 735 M680 725 L680 735 M700 725 L700 735 M720 725 L720 735 M740 725 L740 735 M760 725 L760 735" stroke="#7d8896" stroke-width="1" opacity=".45"/><path d="M180 724.0 Q190.0 718.0 200.0 724.0 Q210.0 718.0 220.0 724.0 Q230.0 718.0 240.0 724.0 Q250.0 718.0 260.0 724.0 Q270.0 718.0 280.0 724.0 Q290.0 718.0 300.0 724.0 Q310.0 718.0 320.0 724.0 Q330.0 718.0 340.0 724.0 Q350.0 718.0 360.0 724.0 Q370.0 718.0 380.0 724.0 Q390.0 718.0 400.0 724.0 Q410.0 718.0 420.0 724.0 Q430.0 718.0 440.0 724.0 Q450.0 718.0 460.0 724.0 Q470.0 718.0 480.0 724.0 Q490.0 718.0 500.0 724.0 Q510.0 718.0 520.0 724.0 Q530.0 718.0 540.0 724.0 Q550.0 718.0 560.0 724.0 Q570.0 718.0 580.0 724.0 Q590.0 718.0 600.0 724.0 Q610.0 718.0 620.0 724.0 Q630.0 718.0 640.0 724.0 Q650.0 718.0 660.0 724.0 Q670.0 718.0 680.0 724.0 Q690.0 718.0 700.0 724.0 Q710.0 718.0 720.0 724.0 Q730.0 718.0 740.0 724.0 Q750.0 718.0 760.0 724.0" fill="none" stroke="#fff6ee" stroke-width="1.2" opacity=".85"/><path d="M880 744.0 Q892.0 736.0 904.0 744.0 Q916.0 736.0 928.0 744.0 Q940.0 736.0 952.0 744.0 Q964.0 736.0 976.0 744.0 Q988.0 736.0 1000.0 744.0 Q1012.0 736.0 1024.0 744.0 Q1036.0 736.0 1048.0 744.0 Q1060.0 736.0 1072.0 744.0 Q1084.0 736.0 1096.0 744.0 Q1108.0 736.0 1120.0 744.0 Q1132.0 736.0 1144.0 744.0 Q1156.0 736.0 1168.0 744.0 Q1180.0 736.0 1192.0 744.0 Q1204.0 736.0 1216.0 744.0 Q1228.0 736.0 1240.0 744.0 Q1252.0 736.0 1264.0 744.0 Q1276.0 736.0 1288.0 744.0 Q1300.0 736.0 1312.0 744.0 Q1324.0 736.0 1336.0 744.0 Q1348.0 736.0 1360.0 744.0 Q1372.0 736.0 1384.0 744.0 Q1396.0 736.0 1408.0 744.0 Q1420.0 736.0 1432.0 744.0 Q1444.0 736.0 1456.0 744.0 Q1468.0 736.0 1480.0 744.0 Q1492.0 736.0 1504.0 744.0 Q1516.0 736.0 1528.0 744.0 L1520 757 L880 757Z" fill="url(#g-inv)"/><path d="M880 745 L880 757 M904 745 L904 757 M928 745 L928 757 M952 745 L952 757 M976 745 L976 757 M1000 745 L1000 757 M1024 745 L1024 757 M1048 745 L1048 757 M1072 745 L1072 757 M1096 745 L1096 757 M1120 745 L1120 757 M1144 745 L1144 757 M1168 745 L1168 757 M1192 745 L1192 757 M1216 745 L1216 757 M1240 745 L1240 757 M1264 745 L1264 757 M1288 745 L1288 757 M1312 745 L1312 757 M1336 745 L1336 757 M1360 745 L1360 757 M1384 745 L1384 757 M1408 745 L1408 757 M1432 745 L1432 757 M1456 745 L1456 757 M1480 745 L1480 757 M1504 745 L1504 757" stroke="#7d8896" stroke-width="1" opacity=".45"/><path d="M880 744.0 Q892.0 736.0 904.0 744.0 Q916.0 736.0 928.0 744.0 Q940.0 736.0 952.0 744.0 Q964.0 736.0 976.0 744.0 Q988.0 736.0 1000.0 744.0 Q1012.0 736.0 1024.0 744.0 Q1036.0 736.0 1048.0 744.0 Q1060.0 736.0 1072.0 744.0 Q1084.0 736.0 1096.0 744.0 Q1108.0 736.0 1120.0 744.0 Q1132.0 736.0 1144.0 744.0 Q1156.0 736.0 1168.0 744.0 Q1180.0 736.0 1192.0 744.0 Q1204.0 736.0 1216.0 744.0 Q1228.0 736.0 1240.0 744.0 Q1252.0 736.0 1264.0 744.0 Q1276.0 736.0 1288.0 744.0 Q1300.0 736.0 1312.0 744.0 Q1324.0 736.0 1336.0 744.0 Q1348.0 736.0 1360.0 744.0 Q1372.0 736.0 1384.0 744.0 Q1396.0 736.0 1408.0 744.0 Q1420.0 736.0 1432.0 744.0 Q1444.0 736.0 1456.0 744.0 Q1468.0 736.0 1480.0 744.0 Q1492.0 736.0 1504.0 744.0 Q1516.0 736.0 1528.0 744.0" fill="none" stroke="#fff6ee" stroke-width="1.2" opacity=".85"/><path d="M40 772.0 Q56.0 762.0 72.0 772.0 Q88.0 762.0 104.0 772.0 Q120.0 762.0 136.0 772.0 Q152.0 762.0 168.0 772.0 Q184.0 762.0 200.0 772.0 Q216.0 762.0 232.0 772.0 Q248.0 762.0 264.0 772.0 Q280.0 762.0 296.0 772.0 Q312.0 762.0 328.0 772.0 Q344.0 762.0 360.0 772.0 Q376.0 762.0 392.0 772.0 Q408.0 762.0 424.0 772.0 Q440.0 762.0 456.0 772.0 Q472.0 762.0 488.0 772.0 Q504.0 762.0 520.0 772.0 Q536.0 762.0 552.0 772.0 Q568.0 762.0 584.0 772.0 Q600.0 762.0 616.0 772.0 Q632.0 762.0 648.0 772.0 Q664.0 762.0 680.0 772.0 Q696.0 762.0 712.0 772.0 Q728.0 762.0 744.0 772.0 Q760.0 762.0 776.0 772.0 Q792.0 762.0 808.0 772.0 Q824.0 762.0 840.0 772.0 Q856.0 762.0 872.0 772.0 Q888.0 762.0 904.0 772.0 L900 790 L40 790Z" fill="url(#g-inv)"/><path d="M40 773 L40 790 M72 773 L72 790 M104 773 L104 790 M136 773 L136 790 M168 773 L168 790 M200 773 L200 790 M232 773 L232 790 M264 773 L264 790 M296 773 L296 790 M328 773 L328 790 M360 773 L360 790 M392 773 L392 790 M424 773 L424 790 M456 773 L456 790 M488 773 L488 790 M520 773 L520 790 M552 773 L552 790 M584 773 L584 790 M616 773 L616 790 M648 773 L648 790 M680 773 L680 790 M712 773 L712 790 M744 773 L744 790 M776 773 L776 790 M808 773 L808 790 M840 773 L840 790 M872 773 L872 790" stroke="#7d8896" stroke-width="1" opacity=".45"/><path d="M40 772.0 Q56.0 762.0 72.0 772.0 Q88.0 762.0 104.0 772.0 Q120.0 762.0 136.0 772.0 Q152.0 762.0 168.0 772.0 Q184.0 762.0 200.0 772.0 Q216.0 762.0 232.0 772.0 Q248.0 762.0 264.0 772.0 Q280.0 762.0 296.0 772.0 Q312.0 762.0 328.0 772.0 Q344.0 762.0 360.0 772.0 Q376.0 762.0 392.0 772.0 Q408.0 762.0 424.0 772.0 Q440.0 762.0 456.0 772.0 Q472.0 762.0 488.0 772.0 Q504.0 762.0 520.0 772.0 Q536.0 762.0 552.0 772.0 Q568.0 762.0 584.0 772.0 Q600.0 762.0 616.0 772.0 Q632.0 762.0 648.0 772.0 Q664.0 762.0 680.0 772.0 Q696.0 762.0 712.0 772.0 Q728.0 762.0 744.0 772.0 Q760.0 762.0 776.0 772.0 Q792.0 762.0 808.0 772.0 Q824.0 762.0 840.0 772.0 Q856.0 762.0 872.0 772.0 Q888.0 762.0 904.0 772.0" fill="none" stroke="#fff6ee" stroke-width="1.2" opacity=".85"/><path d="M700 806.0 Q720.0 793.0 740.0 806.0 Q760.0 793.0 780.0 806.0 Q800.0 793.0 820.0 806.0 Q840.0 793.0 860.0 806.0 Q880.0 793.0 900.0 806.0 Q920.0 793.0 940.0 806.0 Q960.0 793.0 980.0 806.0 Q1000.0 793.0 1020.0 806.0 Q1040.0 793.0 1060.0 806.0 Q1080.0 793.0 1100.0 806.0 Q1120.0 793.0 1140.0 806.0 Q1160.0 793.0 1180.0 806.0 Q1200.0 793.0 1220.0 806.0 Q1240.0 793.0 1260.0 806.0 Q1280.0 793.0 1300.0 806.0 Q1320.0 793.0 1340.0 806.0 Q1360.0 793.0 1380.0 806.0 Q1400.0 793.0 1420.0 806.0 Q1440.0 793.0 1460.0 806.0 Q1480.0 793.0 1500.0 806.0 Q1520.0 793.0 1540.0 806.0 Q1560.0 793.0 1580.0 806.0 Q1600.0 793.0 1620.0 806.0 Q1640.0 793.0 1660.0 806.0 L1660 828 L700 828Z" fill="url(#g-inv)"/><path d="M700 807 L700 828 M740 807 L740 828 M780 807 L780 828 M820 807 L820 828 M860 807 L860 828 M900 807 L900 828 M940 807 L940 828 M980 807 L980 828 M1020 807 L1020 828 M1060 807 L1060 828 M1100 807 L1100 828 M1140 807 L1140 828 M1180 807 L1180 828 M1220 807 L1220 828 M1260 807 L1260 828 M1300 807 L1300 828 M1340 807 L1340 828 M1380 807 L1380 828 M1420 807 L1420 828 M1460 807 L1460 828 M1500 807 L1500 828 M1540 807 L1540 828 M1580 807 L1580 828 M1620 807 L1620 828 M1660 807 L1660 828" stroke="#7d8896" stroke-width="1" opacity=".45"/><path d="M700 806.0 Q720.0 793.0 740.0 806.0 Q760.0 793.0 780.0 806.0 Q800.0 793.0 820.0 806.0 Q840.0 793.0 860.0 806.0 Q880.0 793.0 900.0 806.0 Q920.0 793.0 940.0 806.0 Q960.0 793.0 980.0 806.0 Q1000.0 793.0 1020.0 806.0 Q1040.0 793.0 1060.0 806.0 Q1080.0 793.0 1100.0 806.0 Q1120.0 793.0 1140.0 806.0 Q1160.0 793.0 1180.0 806.0 Q1200.0 793.0 1220.0 806.0 Q1240.0 793.0 1260.0 806.0 Q1280.0 793.0 1300.0 806.0 Q1320.0 793.0 1340.0 806.0 Q1360.0 793.0 1380.0 806.0 Q1400.0 793.0 1420.0 806.0 Q1440.0 793.0 1460.0 806.0 Q1480.0 793.0 1500.0 806.0 Q1520.0 793.0 1540.0 806.0 Q1560.0 793.0 1580.0 806.0 Q1600.0 793.0 1620.0 806.0 Q1640.0 793.0 1660.0 806.0" fill="none" stroke="#fff6ee" stroke-width="1.2" opacity=".85"/><g fill="#16251b"><ellipse cx="1063" cy="695" rx="4.9" ry="7.9"/><ellipse cx="925" cy="753" rx="6.7" ry="10.9"/><ellipse cx="1070" cy="697" rx="5.1" ry="8.4"/><ellipse cx="977" cy="748" rx="9.0" ry="14.6"/><ellipse cx="207" cy="706" rx="8.3" ry="13.4"/><ellipse cx="794" cy="708" rx="6.4" ry="10.4"/><ellipse cx="1413" cy="760" rx="6.2" ry="10.1"/><ellipse cx="664" cy="731" rx="6.1" ry="9.9"/><ellipse cx="369" cy="690" rx="4.4" ry="7.2"/><ellipse cx="373" cy="760" rx="5.6" ry="9.1"/><ellipse cx="451" cy="709" rx="5.5" ry="8.9"/><ellipse cx="906" cy="711" rx="6.3" ry="10.3"/><ellipse cx="988" cy="689" rx="7.5" ry="12.1"/><ellipse cx="1523" cy="786" rx="7.8" ry="12.6"/><ellipse cx="166" cy="754" rx="4.7" ry="7.7"/><ellipse cx="334" cy="705" rx="6.6" ry="10.7"/><ellipse cx="164" cy="786" rx="5.6" ry="9.2"/><ellipse cx="582" cy="689" rx="4.3" ry="6.9"/><ellipse cx="602" cy="732" rx="7.4" ry="12.1"/><ellipse cx="759" cy="692" rx="8.2" ry="13.3"/><ellipse cx="746" cy="756" rx="5.3" ry="8.5"/><ellipse cx="1199" cy="727" rx="7.8" ry="12.6"/><ellipse cx="826" cy="713" rx="6.4" ry="10.5"/><ellipse cx="235" cy="788" rx="10.5" ry="17.0"/><ellipse cx="477" cy="695" rx="4.6" ry="7.5"/><ellipse cx="587" cy="710" rx="4.7" ry="7.7"/></g><rect y="836" width="1600" height="70" fill="#0f1912"/></g>
+</svg>
+          <img class="paisaje__foto" alt="" data-foto-inicio>
+          <div class="paisaje__tinte"></div>
+          <div class="niebla niebla--1"></div>
+          <div class="niebla niebla--2"></div>
+          <div class="niebla niebla--3"></div>
+        </div>
       </div>
-      <ul class="hero__datos">
-        <li>Bonche de 25 tallos desde $2</li>
-        <li>Envíos por cooperativa a Ecuador, Perú y Colombia</li>
-        <li>Te atendemos por WhatsApp las 24 horas</li>
-      </ul>
+      <div class="fondo" data-i="1" style="background-image:url('img/cine/altura-fondo.jpg')"></div>
+      <div class="fondo" data-i="2" style="background-image:url('img/cine/invernadero-fondo.jpg')"></div>
+      <div class="fondo" data-i="3" style="background-image:url('img/cine/rosa-fondo.jpg')"></div>
+      <div class="fondo" data-i="4" style="background-image:url('img/cine/cosecha-fondo.jpg')"></div>
+      <div class="fondo" data-i="5" style="background-image:url('img/cine/bonche-fondo.jpg')"></div>
+      <div class="fondo fondo--final" data-i="6" style="background-image:url('img/cine/campo-fondo.jpg')"></div>
     </div>
-    <figure class="hero__arco">
-      <img src="img/logo-rosse.jpg" width="896" height="1195" fetchpriority="high"
-           alt="Logo de ROSSE CAB'S sobre una rosa color durazno con una mariposa morada">
-    </figure>
+
+    <div class="cine__marco" aria-hidden="true"></div>
+    <div class="cine__ventana" aria-hidden="true">
+      <div class="ventana__media" data-i="1"><video muted loop playsinline preload="none" poster="img/cine/altura.jpg" data-src="videos/altura.mp4"></video></div>
+      <div class="ventana__media" data-i="2"><video muted loop playsinline preload="none" poster="img/cine/invernadero.jpg" data-src="videos/invernadero.mp4"></video></div>
+      <div class="ventana__media" data-i="3"><video muted loop playsinline preload="none" poster="img/cine/rosa.jpg" data-src="videos/rosa.mp4"></video></div>
+      <div class="ventana__media" data-i="4"><img src="img/cine/cosecha.jpg" alt="" loading="lazy"></div>
+      <div class="ventana__media" data-i="5"><img src="img/cine/bonche.jpg" alt="" loading="lazy"></div>
+      <div class="ventana__media" data-i="6"><video muted loop playsinline preload="none" poster="img/cine/campo.jpg" data-src="videos/campo.mp4"></video></div>
+    </div>
+
+    <div class="cine__textos">
+      <div class="texto" data-i="0">
+        <h1 class="palabra"><span class="sr">ROSSE CAB'S, rosas de </span><span class="letras">Tupigachi</span></h1>
+        <p class="frase">Rosas que crecen frente al Cayambe, en Pedro Moncayo, Ecuador.</p>
+      </div>
+      <div class="texto" data-i="1">
+        <h2 class="palabra"><span class="letras">Altura</span></h2>
+        <p class="frase">A más de 2.800 metros, las nubes pasan sobre nuestros invernaderos.</p>
+      </div>
+      <div class="texto" data-i="2">
+        <h2 class="palabra palabra--larga"><span class="letras">Invernadero</span></h2>
+        <p class="frase">Aquí cada planta se cuida a mano, todos los días.</p>
+      </div>
+      <div class="texto" data-i="3">
+        <h2 class="palabra"><span class="letras">Rosa</span></h2>
+        <p class="frase">La cortamos en su punto justo de apertura.</p>
+      </div>
+      <div class="texto" data-i="4">
+        <h2 class="palabra"><span class="letras">Cosecha</span></h2>
+        <p class="frase">Del tallo a tus manos, recién cortada.</p>
+      </div>
+      <div class="texto" data-i="5">
+        <h2 class="palabra palabra--numero"><span class="letras">25</span></h2>
+        <p class="frase">tallos en cada bonche, desde $2.</p>
+      </div>
+      <div class="texto texto--final" data-i="6">
+        <img class="texto__logo" src="img/logo-rosse.jpg" alt="Logo de ROSSE CAB'S" loading="lazy" width="896" height="1195">
+        <p class="palabra palabra--firma"><span class="letras">Tierra de Dios</span></p>
+        <h2 class="final__titulo">Rosas que cuentan tu historia</h2>
+        <p class="frase">Flor nacional, flor premium y arreglos, directo del productor. Enviamos a Ecuador, Perú y Colombia.</p>
+        <div class="botones">
+          <a class="boton" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero hacer un pedido de rosas.">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+            Pedir por WhatsApp
+          </a>
+          <a class="boton boton--linea" href="#variedades">Ver variedades</a>
+        </div>
+      </div>
+    </div>
+
+    <ol class="cine__guia" aria-hidden="true">
+      <li>Tupigachi</li><li>Altura</li><li>Invernadero</li><li>Rosa</li><li>Cosecha</li><li>Bonche</li><li>ROSSE CAB'S</li>
+    </ol>
+    <div class="cine__progreso" aria-hidden="true"><span></span></div>
+    <p class="cine__pista" aria-hidden="true">Desliza para entrar a la finca</p>
   </div>
-</header>
+</section>
 
 <main id="contenido">
+
+  <!-- ============ VARIEDADES (carrusel) ============
+       Para poner o cambiar la foto de una variedad, sube a img/variedades una foto vertical
+       con el nombre exacto: explorer.jpg, mondial.jpg, be-sweet.jpg, mandarin-xpression.jpg,
+       pink-xpression.jpg, mandala.jpg -->
+  <section class="seccion seccion--oscura variedades" id="variedades" aria-labelledby="t-variedades">
+    <div class="contenedor variedades__cabecera">
+      <div class="cabecera">
+        <h2 id="t-variedades">Seis variedades, una sola tierra</h2>
+        <p>Todas vienen en bonches de 25 tallos. Desliza para verlas.</p>
+      </div>
+      <div class="carrusel__botones">
+        <button class="carrusel__boton" type="button" data-dir="-1" aria-label="Ver variedades anteriores">&#8249;</button>
+        <button class="carrusel__boton" type="button" data-dir="1" aria-label="Ver más variedades">&#8250;</button>
+      </div>
+    </div>
+    <ul class="carrusel" id="carrusel" tabindex="0" aria-label="Variedades de rosas">
+        <li class="tarjeta" style="--c1:#B3263A;--c2:#6E0F1E;--trazo:rgba(255,235,235,.55)">
+          <div class="tarjeta__foto">
+            <svg class="tarjeta__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
+            <img src="img/variedades/explorer.jpg" alt="Rosas Explorer" loading="lazy" onerror="this.remove()">
+          </div>
+          <h3>Explorer</h3>
+          <p class="tono">Roja</p>
+          <p>Rojo intenso y botón grande. La rosa clásica para decir te quiero y la reina de San Valentín.</p>
+          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Explorer.">Pedir Explorer</a>
+        </li>
+        <li class="tarjeta" style="--c1:#F6F4E6;--c2:#D3DDBA;--trazo:rgba(60,80,55,.35)">
+          <div class="tarjeta__foto">
+            <svg class="tarjeta__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
+            <img src="img/variedades/mondial.jpg" alt="Rosas Mondial" loading="lazy" onerror="this.remove()">
+          </div>
+          <h3>Mondial</h3>
+          <p class="tono">Blanca</p>
+          <p>Blanco cremoso con un toque verde en los pétalos de afuera. Ideal para bodas, bautizos y arreglos elegantes.</p>
+          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Mondial.">Pedir Mondial</a>
+        </li>
+        <li class="tarjeta" style="--c1:#F8CDD5;--c2:#E296AA;--trazo:rgba(255,255,255,.7)">
+          <div class="tarjeta__foto">
+            <svg class="tarjeta__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
+            <img src="img/variedades/be-sweet.jpg" alt="Rosas Be Sweet" loading="lazy" onerror="this.remove()">
+          </div>
+          <h3>Be Sweet</h3>
+          <p class="tono">Rosa pastel</p>
+          <p>Rosado suave y romántico, con cabeza grande. Luce mucho en ramos y centros de mesa.</p>
+          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Be Sweet.">Pedir Be Sweet</a>
+        </li>
+        <li class="tarjeta" style="--c1:#F7B994;--c2:#E3825B;--trazo:rgba(255,255,255,.7)">
+          <div class="tarjeta__foto">
+            <svg class="tarjeta__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
+            <img src="img/variedades/mandarin-xpression.jpg" alt="Rosas Mandarin Xpression" loading="lazy" onerror="this.remove()">
+          </div>
+          <h3>Mandarin Xpression</h3>
+          <p class="tono">Durazno y salmón, tipo jardín</p>
+          <p>Rosa tipo jardín de pétalos llenos y centro verde. Una de las más llamativas de la finca.</p>
+          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Mandarin Xpression.">Pedir Mandarin Xpression</a>
+        </li>
+        <li class="tarjeta" style="--c1:#F5B1A8;--c2:#DA7880;--trazo:rgba(255,255,255,.7)">
+          <div class="tarjeta__foto">
+            <svg class="tarjeta__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
+            <img src="img/variedades/pink-xpression.jpg" alt="Rosas Pink Xpression" loading="lazy" onerror="this.remove()">
+          </div>
+          <h3>Pink Xpression</h3>
+          <p class="tono">Rosada, tipo jardín</p>
+          <p>Rosa tipo jardín en rosado cálido, llena de pétalos. Perfecta para novias y arreglos románticos.</p>
+          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Pink Xpression.">Pedir Pink Xpression</a>
+        </li>
+        <li class="tarjeta" style="--c1:#FADBE0;--c2:#E9AABA;--trazo:rgba(255,255,255,.75)">
+          <div class="tarjeta__foto">
+            <svg class="tarjeta__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
+            <img src="img/variedades/mandala.jpg" alt="Rosas Mandala" loading="lazy" onerror="this.remove()">
+          </div>
+          <h3>Mandala</h3>
+          <p class="tono">Rosa suave</p>
+          <p>Rosado suave con una forma especial. Muy pedida por floristas para diseños y ramos.</p>
+          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Mandala.">Pedir Mandala</a>
+        </li>
+    </ul>
+  </section>
+
 
   <!-- ============ QUÉ VENDEMOS ============ -->
   <section class="seccion seccion--clara" id="vendemos" aria-labelledby="t-vendemos">
@@ -153,113 +312,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
           Cotizar por WhatsApp
         </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ VARIEDADES ============ -->
-  <!-- Para poner o cambiar la foto de una variedad, sube a la carpeta img/variedades
-       una foto cuadrada con el nombre exacto: explorer.jpg, mondial.jpg, be-sweet.jpg,
-       mandarin-xpression.jpg, pink-xpression.jpg, mandala.jpg -->
-  <section class="seccion seccion--clara" id="variedades" aria-labelledby="t-variedades">
-    <div class="contenedor">
-      <div class="cabecera cabecera--centro">
-        <h2 id="t-variedades">Nuestras variedades</h2>
-        <p>Seis variedades que cultivamos en nuestros invernaderos. Todas vienen en bonches de 25 tallos.</p>
-      </div>
-      <ul class="variedades">
-        <li class="variedad" style="--c1:#B3263A;--c2:#6E0F1E;--trazo:rgba(255,235,235,.55)">
-          <div class="flor">
-            <svg class="flor__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
-            <img src="img/variedades/explorer.jpg" alt="Rosas rojas Explorer" loading="lazy" onerror="this.remove()">
-          </div>
-          <h3>Explorer</h3>
-          <p class="tono">Roja</p>
-          <p>Rojo intenso y botón grande. La rosa clásica para decir te quiero y la reina de San Valentín.</p>
-          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Explorer.">Pedir Explorer</a>
-        </li>
-        <li class="variedad" style="--c1:#F6F4E6;--c2:#D3DDBA;--trazo:rgba(60,80,55,.35)">
-          <div class="flor">
-            <svg class="flor__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
-            <img src="img/variedades/mondial.jpg" alt="Rosas blancas Mondial" loading="lazy" onerror="this.remove()">
-          </div>
-          <h3>Mondial</h3>
-          <p class="tono">Blanca</p>
-          <p>Blanco cremoso con un toque verde en los pétalos de afuera. Ideal para bodas, bautizos y arreglos elegantes.</p>
-          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Mondial.">Pedir Mondial</a>
-        </li>
-        <li class="variedad" style="--c1:#F8CDD5;--c2:#E296AA;--trazo:rgba(255,255,255,.7)">
-          <div class="flor">
-            <svg class="flor__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
-            <img src="img/variedades/be-sweet.jpg" alt="Rosas Be Sweet" loading="lazy" onerror="this.remove()">
-          </div>
-          <h3>Be Sweet</h3>
-          <p class="tono">Rosa pastel</p>
-          <p>Rosado suave y romántico, con cabeza grande. Luce mucho en ramos y centros de mesa.</p>
-          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Be Sweet.">Pedir Be Sweet</a>
-        </li>
-        <li class="variedad" style="--c1:#F7B994;--c2:#E3825B;--trazo:rgba(255,255,255,.7)">
-          <div class="flor">
-            <svg class="flor__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
-            <img src="img/variedades/mandarin-xpression.jpg" alt="Rosas Mandarin Xpression color durazno" loading="lazy" onerror="this.remove()">
-          </div>
-          <h3>Mandarin Xpression</h3>
-          <p class="tono">Durazno y salmón, tipo jardín</p>
-          <p>Rosa tipo jardín de pétalos llenos y centro verde. Una de las más llamativas de la finca.</p>
-          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Mandarin Xpression.">Pedir Mandarin Xpression</a>
-        </li>
-        <li class="variedad" style="--c1:#F5B1A8;--c2:#DA7880;--trazo:rgba(255,255,255,.7)">
-          <div class="flor">
-            <svg class="flor__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
-            <img src="img/variedades/pink-xpression.jpg" alt="Rosas Pink Xpression" loading="lazy" onerror="this.remove()">
-          </div>
-          <h3>Pink Xpression</h3>
-          <p class="tono">Rosada, tipo jardín</p>
-          <p>Rosa tipo jardín en rosado cálido, llena de pétalos. Perfecta para novias y arreglos románticos.</p>
-          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Pink Xpression.">Pedir Pink Xpression</a>
-        </li>
-        <li class="variedad" style="--c1:#FADBE0;--c2:#E9AABA;--trazo:rgba(255,255,255,.75)">
-          <div class="flor">
-            <svg class="flor__dibujo" viewBox="0 0 100 100" aria-hidden="true"><use href="#i-rosa"/></svg>
-            <img src="img/variedades/mandala.jpg" alt="Rosas Mandala" loading="lazy" onerror="this.remove()">
-          </div>
-          <h3>Mandala</h3>
-          <p class="tono">Rosa suave</p>
-          <p>Rosado suave con una forma especial. Muy pedida por floristas para diseños y ramos.</p>
-          <a class="enlace" href="https://wa.me/593963923399" data-wa="Hola ROSSE CAB'S, quiero pedir rosas Mandala.">Pedir Mandala</a>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ LA FINCA ============ -->
-  <!-- Si subes un video llamado finca.mp4 a la carpeta "videos", se muestra solo en lugar de la foto grande. -->
-  <section class="seccion seccion--oscura" id="finca" aria-labelledby="t-finca">
-    <div class="contenedor finca">
-      <div class="finca__texto">
-        <h2 id="t-finca">Desde Loma Gorda, a más de 2.800 metros</h2>
-        <p>Nuestras rosas crecen en invernaderos de Tupigachi, en Pedro Moncayo, al norte de Pichincha. El sol de altura y las noches frías de la sierra dan tallos firmes, botones grandes y colores vivos.</p>
-        <p>Cosechamos a mano, en el punto justo de apertura, y empacamos en la misma finca. Por eso tus rosas llegan frescas y duran más en el florero.</p>
-        <dl class="finca__datos">
-          <div><dt>Producción propia</dt><dd>Sembramos y cuidamos cada planta.</dd></div>
-          <div><dt>Corte del día</dt><dd>Lo que pides sale recién cortado.</dd></div>
-          <div><dt>Sin intermediarios</dt><dd>Nos compras directo a nosotros.</dd></div>
-        </dl>
-      </div>
-      <div class="finca__fotos">
-        <figure class="finca__principal">
-          <img src="img/finca/cosecha.jpg" data-video="videos/finca.mp4" loading="lazy" width="1050" height="1400"
-               alt="Trabajadora cargando un gran bonche de rosas color durazno dentro del invernadero">
-          <figcaption>Cosecha en el invernadero</figcaption>
-        </figure>
-        <figure>
-          <img src="img/finca/corte.jpg" loading="lazy" width="1400" height="1050" alt="Rosas blancas recién cortadas sobre la mesa de la finca">
-          <figcaption>Corte del día</figcaption>
-        </figure>
-        <figure>
-          <img src="img/finca/cuidado.jpg" loading="lazy" width="800" height="1000" alt="Trabajador con traje de protección cuidando las plantas de rosas">
-          <figcaption>Cuidado diario</figcaption>
-        </figure>
       </div>
     </div>
   </section>
@@ -570,7 +622,7 @@
     </div>
   </div>
   <div class="contenedor pie__final">
-    <p>© <span id="anio">2026</span> ROSSE CAB'S. Pedro Moncayo, Ecuador.</p>
+    <p>© <span id="anio">2026</span> ROSSE CAB'S. Pedro Moncayo, Ecuador. <span class="pie__credito-foto" data-credito-foto>Foto del Cayambe: <a href="https://unsplash.com/photos/snow-covered-mountain-under-blue-sky-during-daytime-G96Bw-AhdQw" target="_blank" rel="noopener">Apolo Photographer en Unsplash</a>.</span></p>
     <a class="credito" data-link="disenador" href="https://www.tiktok.com/@jhordycabascango21" target="_blank" rel="noopener" aria-label="Diseñado por (abre TikTok)">
       Diseñado por
       <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tiktok"/></svg>
